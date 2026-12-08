@@ -1,0 +1,45 @@
+{
+  "name": "tenant-rbac",
+  "version": "0.1.0",
+  "description": "Zero-dependency multi-tenant RBAC and ABAC policy engine with strict tenant isolation and TypeScript autocomplete.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts --clean",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "rbac",
+    "abac",
+    "multi-tenant",
+    "saas",
+    "authorization",
+    "permissions",
+    "typescript",
+    "zero-dependency"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "tsup": "^8.4.0",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5"
+  }
+}
