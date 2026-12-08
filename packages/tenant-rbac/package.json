@@ -1,6 +1,6 @@
 {
   "name": "tenant-rbac",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Zero-dependency multi-tenant RBAC and ABAC policy engine with strict tenant isolation and TypeScript autocomplete.",
   "type": "module",
   "main": "./dist/index.cjs",

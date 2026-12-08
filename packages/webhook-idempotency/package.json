@@ -1,6 +1,6 @@
 {
   "name": "webhook-idempotency",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Zero-dependency webhook signature verification and idempotency guard with in-flight locking and replay protection.",
   "type": "module",
   "main": "./dist/index.cjs",

@@ -185,6 +185,30 @@ importers:
 
   .: {}
 
+  packages/geo-bounds-query:
+    devDependencies:
+      tsup:
+        specifier: ^8.4.0
+        version: 8.5.1(postcss@8.5.34)(typescript@5.9.3)
+      typescript:
+        specifier: ^5.7.3
+        version: 5.9.3
+      vitest:
+        specifier: ^3.0.5
+        version: 3.2.7(@types/node@22.20.7)
+
+  packages/llm-quota-guard:
+    devDependencies:
+      tsup:
+        specifier: ^8.4.0
+        version: 8.5.1(postcss@8.5.34)(typescript@5.9.3)
+      typescript:
+        specifier: ^5.7.3
+        version: 5.9.3
+      vitest:
+        specifier: ^3.0.5
+        version: 3.2.7(@types/node@22.20.7)
+
   packages/resilient-llm-guard:
     devDependencies:
       tsup:
@@ -214,6 +238,18 @@ importers:
       '@types/node':
         specifier: ^22.10.0
         version: 22.20.7
+      tsup:
+        specifier: ^8.4.0
+        version: 8.5.1(postcss@8.5.34)(typescript@5.9.3)
+      typescript:
+        specifier: ^5.7.3
+        version: 5.9.3
+      vitest:
+        specifier: ^3.0.5
+        version: 3.2.7(@types/node@22.20.7)
+
+  packages/whatsapp-flow-router:
+    devDependencies:
       tsup:
         specifier: ^8.4.0
         version: 8.5.1(postcss@8.5.34)(typescript@5.9.3)
